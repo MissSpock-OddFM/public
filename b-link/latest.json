@@ -28,7 +28,7 @@
     "sha256": "13291bcd825da5858ca27a35443e9a2c229a40616c0910086de2db12c5c9312c"
   },
   "os_update": {
-    "url": "os-update.sh",
-    "sha256": "cfc5c9ab2b0924e650a5fb975f4b544515b936d6d727a6bcda43851e21f5afdf"
+    "url": "os-performance-2.sh",
+    "sha256": "f8637142fa3d557ba6df9f66d00f6e6224487c9acb324e7e7643dabe1b9513a7"
   }
 }
